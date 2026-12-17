@@ -1,0 +1,15 @@
+# Activar el motor de reescritura
+RewriteEngine On
+
+# Ruta base del proyecto
+RewriteBase /DWES03_TE02/src/public
+
+# A partir de aqui se habilitar la reescritura de directorios.
+# Si NO es un directorio real
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Si NO es un fichero real
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Redirigir todo a index.php (Front Controller)
+RewriteRule ^(.*)$ index.php?/$1 [QSA,L]
