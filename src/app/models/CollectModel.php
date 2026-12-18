@@ -3,6 +3,17 @@ declare(strict_types=1);
 
 namespace src\app\models;
 
+<<<<<<< HEAD
+class CollectModel {
+    protected int $id ;
+    protected string $nombre ;
+    protected int $tamanio ;
+    protected array $posesion ;
+    protected string $fechaIn ; 
+    protected string $fechaFin ;
+}
+
+=======
 class CollectModel
 {
     protected int $id;
@@ -76,3 +87,4 @@ class CollectModel
         return true;
     }
 }
+>>>>>>> desarrollo
