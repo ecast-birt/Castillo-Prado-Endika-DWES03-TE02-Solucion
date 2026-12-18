@@ -125,11 +125,11 @@ class Collection {
         }
 
         $model->guardarTodo($filtrados);
-        // echo (new ApiReply('success', 200, "Elemento con ID $id eliminado"))->toJson();
+        echo (new ApiReply('success', 204, "Elemento con ID $id eliminado"))->toJson();
     
 
-        $reply = new ApiReply('success', 204, "Elemento con ID $id eliminado correctamente");
-        echo $reply->toJson();
+        // $reply = new ApiReply('success', 204, "Elemento con ID $id eliminado correctamente");
+        // echo $reply->toJson();
     
         // echo "Hola desde el metodo deletePost() de POST Controller <br>";
         // echo "El ID del post es " . $id . "<br>";
