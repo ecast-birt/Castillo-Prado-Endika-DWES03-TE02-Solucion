@@ -3,11 +3,7 @@ declare(strict_types=1);
 
 namespace src\app\models; 
 
-<<<<<<< HEAD
-class ApiResply {
-=======
 class ApiReply {
->>>>>>> desarrollo
     public function __construct(
         public string $status,
         public int $code,
