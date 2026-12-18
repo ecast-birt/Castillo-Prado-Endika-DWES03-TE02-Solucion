@@ -6,7 +6,11 @@ use src\core\router ;
 use src\app\controllers\Collection ;
 
 
+<<<<<<< HEAD
 echo 'Kaixo desde MVC! esto es una API! <br>';
+=======
+// echo 'Kaixo desde MVC! esto es una API! <br>';
+>>>>>>> desarrollo
 
 //1 paso - recibimos la url desde php que s la introducida
 $url = $_SERVER['QUERY_STRING'];
@@ -142,6 +146,10 @@ if ($method === 'GET') {
             'code'    => 404,
             'message' => "El método '$action' no existe en '$controllerName'"
         ], JSON_UNESCAPED_UNICODE);
+<<<<<<< HEAD
+=======
+        
+>>>>>>> desarrollo
     }
 } else {
     http_response_code(404);
