@@ -14,7 +14,7 @@ $url = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 // Quita el prefijo de XAMPP en local (en Docker/Render no hace nada porque no existe)
 $url = str_replace('/DWES03_TE02/src', '', $url);
 
-echo 'URL = ' . $url . '<br>';
+//echo 'URL = ' . $url . '<br>';
 
 //añadimso las rutas en el router.
 $router = new Router();
