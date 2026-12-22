@@ -2,14 +2,18 @@
 
 require_once __DIR__ . '/../vendor/autoload.php';
 
-use src\core\router ; 
+use src\core\Router ; 
 use src\app\controllers\Collection ;
 
 
 // echo 'Kaixo desde MVC! esto es una API! <br>';
 
 //1 paso - recibimos la url desde php que s la introducida
-$url = $_SERVER['QUERY_STRING'];
+$url = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+
+// Quita el prefijo de XAMPP en local (en Docker/Render no hace nada porque no existe)
+$url = str_replace('/DWES03_TE02/src', '', $url);
+
 echo 'URL = ' . $url . '<br>';
 
 //añadimso las rutas en el router.
